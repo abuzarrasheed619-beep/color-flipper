@@ -1,0 +1,18 @@
+button{
+    background: white;
+    border-radius: 5px;
+    width: 100px;
+    height: 40px;
+    margin: 5px;
+    font-style: oblique;
+    font-weight: bolder;
+}
+#green{
+    background-color: green;
+}
+#red{
+    background-color: red;
+}
+#blue{
+    background-color: blue;
+}
